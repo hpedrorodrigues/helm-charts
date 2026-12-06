@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   disturbed-cli:
   - apiVersion: v2
+    appVersion: 1.0.104
+    created: "2026-12-06T18:25:08.43658717Z"
+    description: Disturbed CLI
+    digest: 24e91dc164df66b0c8c97a2a9c30c43450de233c81af39ced31b2ddfe779a4e7
+    home: https://github.com/hpedrorodrigues/disturbed_cli
+    keywords:
+    - on-call
+    - schedule
+    maintainers:
+    - name: hpedrorodrigues
+    name: disturbed-cli
+    sources:
+    - https://github.com/hpedrorodrigues/disturbed_cli
+    - https://github.com/hpedrorodrigues/helm-charts/tree/main/charts/disturbed-cli
+    urls:
+    - https://github.com/hpedrorodrigues/helm-charts/releases/download/disturbed-cli-1.0.104/disturbed-cli-1.0.104.tgz
+    version: 1.0.104
+  - apiVersion: v2
     appVersion: 1.0.102
     created: "2026-11-21T12:32:05.061402995Z"
     description: Disturbed CLI
@@ -415,4 +433,4 @@ entries:
     urls:
     - https://github.com/hpedrorodrigues/helm-charts/releases/download/disturbed-cli-0.1.0/disturbed-cli-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-21T12:32:05.061510699Z"
+generated: "2026-12-06T18:25:08.436794225Z"
